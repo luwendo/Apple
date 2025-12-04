@@ -1,0 +1,100 @@
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple calculator</title>
+    
+<!-- Code injected by Five-server -->
+  <script async="" data-id="five-server" data-file="c:\Users\user\Desktop\calculator\index.html" type="application/javascript" src="./Simple calculator_files/fiveserver.js.download"></script>
+  <style>      
+      /* Injected by five-server */
+      /*[data-highlight="true"] {
+        border: 1px rgb(90,170,255) solid !important;
+        background-color: rgba(155,215,255,0.5);
+        animation: fadeOutHighlight 1s forwards 0.5s;
+      }
+      img[data-highlight="true"] {
+        filter: sepia(100%) hue-rotate(180deg) saturate(200%);
+        animation: fadeOutHighlightIMG 0.5s forwards 0.5s;
+      }*/
+      @keyframes fadeOutHighlight {
+        from {background-color: rgba(155,215,255,0.5);}
+        to {background-color: rgba(155,215,255,0);}
+      }      
+      @keyframes fadeOutHighlightIMG {
+        0% {filter: sepia(100%) hue-rotate(180deg) saturate(200%);}
+        33% {filter: sepia(66%) hue-rotate(180deg) saturate(100%);}
+        50% {filter: sepia(50%) hue-rotate(90deg) saturate(50%);}
+        66% {filter: sepia(33%) hue-rotate(0deg) saturate(100%);}
+        100% {filter: sepia(0%) hue-rotate(0deg) saturate(100%);}
+      }
+      @keyframes fiveserverInfoPopup {
+        0%   {top:-40px;}
+        15%  {top:4px;}
+        85%  {top:4px;}
+        100% {top:-40px;}
+      }
+      /*smaller*/
+      @media (max-width: 640px) {
+        #fiveserver-info-wrapper {
+          max-width: 98%;
+        }
+        #fiveserver-info {
+          border-radius: 0px;
+        }      
+      }
+
+      </style><link rel="stylesheet" href="./Simple calculator_files/style.css"></head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <form>
+                <div class="display">
+                    <input type="text" name="display">
+                </div>
+                <div>
+                    <input type="button" value="AC" onclick="display.value = ''" id="operator">
+                    <input type="button" value="CL" onclick="display.value = display.value.toString().slice(0, -1)" id="operator">
+                    <input type="button" value="." onclick="display.value += '.'">
+                    <input type="button" value="/" onclick="display.value += '/'">
+                </div>
+                <div>
+                    <input type="button" value="7" onclick="display.value += &#39;7&#39; ">
+                    <input type="button" value="8" onclick="display.value += &#39;8&#39; ">
+                    <input type="button" value="9" onclick="display.value += &#39;9&#39; ">
+                    <input type="button" value="-" onclick="display.value += &#39;-&#39; ">
+                </div>
+                <div>
+                    <input type="button" value="4" onclick="display.value += &#39;4&#39; ">
+                    <input type="button" value="5" onclick="display.value += &#39;5&#39; ">
+                    <input type="button" value="6" onclick="display.value += &#39;6&#39; ">
+                    <input type="button" value="+" onclick="display.value += &#39;+&#39; ">
+                </div>
+                <div>
+                    <input type="button" value="1" onclick="display.value += &#39;1&#39; ">
+                    <input type="button" value="2" onclick="display.value += &#39;2&#39; ">
+                    <input type="button" value="3" onclick="display.value += &#39;3&#39; ">
+                    <input type="button" value="*" onclick="display.value += &#39;*&#39; ">
+                </div>
+                <div>
+                    <input type="button" value="00" onclick="display.value += &#39;00&#39; ">
+                    <input type="button" value="0" onclick="display.value += &#39;0&#39; ">
+                    <input type="button" value="=" onclick="display.value = eval(display.value)" class="equal" id="operator">
+                </div>
+            </form>
+        </div>
+    </div>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>
